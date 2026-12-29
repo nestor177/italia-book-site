@@ -1,0 +1,6 @@
+:HL["/italia-book-site/_next/static/chunks/3jj-8ux2-59o9.css","style"]
+:HL["/italia-book-site/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/italia-book-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/italia-book-site/_next/static/chunks/2rhay9vyxt54u.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"t6xyhxCa9jZ8ACOngeMaZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
